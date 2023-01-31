@@ -16,7 +16,7 @@
 ***
 
 Product backlog (needs to be linked)
-[Product backlog](files/cs6232_g1_productBacklog.pdf "Product Backlog PDF")
+[Product backlog][Product Backlog]((files/cs6232_g1_productBacklog.pdf "Product Backlog PDF"))
 
 Initial mockups (needs to be linked)
 
