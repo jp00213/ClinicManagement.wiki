@@ -16,7 +16,9 @@
 ***
 
 
-[Product Backlog]((files/cs6232_g1_productBacklog.pdf "Product Backlog PDF")
+Product Backlog
+[cs6232_g1_productBacklog.pdf](https://github.com/jp00213/ClinicManagement/files/10542659/cs6232_g1_productBacklog.pdf)
+
 
 Initial mockups (needs to be linked)
 
