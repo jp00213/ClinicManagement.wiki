@@ -17,8 +17,7 @@
 
 
 Product Backlog:
-[CS6232 Product Backlog](https://github.com/jp00213/ClinicManagement/files/10542659/cs6232_g1_productBacklog.pdf)
-
+[cs6232_g1_productBacklog.pdf](https://github.com/jp00213/ClinicManagement/files/10717426/cs6232_g1_productBacklog.pdf)
 
 Initial mockups: [CS6232 Mockups](https://github.com/jp00213/ClinicManagement/blob/main/files/Clinic%20Management%20Application.pdf)
 
