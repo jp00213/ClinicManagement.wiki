@@ -22,4 +22,4 @@ Product Backlog:
 
 Initial mockups (needs to be linked)
 
-ERD/EERD for DB (needs to be linked)
+ERD/EERD for DB, initial version: [CS6232 ERD](https://github.com/jp00213/ClinicManagement/blob/main/files/cs6232-g1-erd-v1.pdf)
