@@ -17,9 +17,9 @@
 
 
 Product Backlog:
-[cs6232_g1_productBacklog.pdf](https://github.com/jp00213/ClinicManagement/files/10542659/cs6232_g1_productBacklog.pdf)
+[CS6232 Product Backlog](https://github.com/jp00213/ClinicManagement/files/10542659/cs6232_g1_productBacklog.pdf)
 
 
-Initial mockups (needs to be linked)
+Initial mockups: [CS6232 Mockups](https://github.com/jp00213/ClinicManagement/blob/main/files/Clinic%20Management%20Application.pdf)
 
 ERD/EERD for DB, initial version: [CS6232 ERD](https://github.com/jp00213/ClinicManagement/blob/main/files/cs6232-g1-erd-v1.pdf)
