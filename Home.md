@@ -11,6 +11,7 @@
 * Alyssa Harris - ah00214@my.westga.edu
 * Jennifer Parks - jp00231@my.westga.edu - scrum master / product owner
 * Chiaosy Tan - ct00094@my.westga.edu
+* Amber Nicholas - anicho16@my.westga.edu
 
 
 ***
